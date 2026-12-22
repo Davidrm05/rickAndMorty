@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_episodes">
+
+    <fragment
+        android:id="@+id/nav_episodes"
+        android:name="dam.pmdm.romero_munoz_david_pmdm3.ui.episodes.EpisodesFragment"
+        android:label="Episodios">
+        <action
+            android:id="@+id/action_episodes_to_detail"
+            app:destination="@id/nav_detail" />
+    </fragment>
+    <fragment
+        android:id="@+id/nav_detail"
+        android:name="dam.pmdm.romero_munoz_david_pmdm3.ui.detail.DetailFragment"
+        android:label="Detalles" />
+    <fragment
+        android:id="@+id/nav_stats"
+        android:name="dam.pmdm.romero_munoz_david_pmdm3.ui.stats.StatsFragment"
+        android:label="Estadísticas" />
+    <fragment
+        android:id="@+id/nav_about"
+        android:name="dam.pmdm.romero_munoz_david_pmdm3.ui.about.AboutFragment"
+        android:label="Acerca de" />
+</navigation>

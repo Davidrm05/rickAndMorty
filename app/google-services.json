@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "624654065018",
+    "project_id": "romero-munoz-david-pmdm3",
+    "storage_bucket": "romero-munoz-david-pmdm3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:624654065018:android:6ebe29d9f8b46029de8ac3",
+        "android_client_info": {
+          "package_name": "dam.pmdm.romero_munoz_david_pmdm3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAslofw0GCn6-Dsq975wUpIBdq6tpk_Rjg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

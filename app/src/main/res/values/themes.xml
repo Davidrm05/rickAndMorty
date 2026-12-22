@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Romero_Munoz_David_PMDM3" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/verde_neon</item>
+        <item name="colorOnPrimary">@color/azul_oscuro</item>
+        <item name="colorSecondary">@color/amarillo</item>
+        <item name="colorOnSecondary">@color/azul_oscuro</item>
+        <item name="colorSurface">@color/azul_oscuro</item>
+        <item name="colorOnSurface">@android:color/white</item>
+        <item name="android:colorBackground">@color/azul_oscuro</item>
+        <item name="android:windowBackground">@color/azul_oscuro</item>
+        <item name="colorSecondaryContainer">@color/verde_neon</item>
+        <item name="colorOnSecondaryContainer">@color/azul_oscuro</item>
+    </style>
+</resources>
